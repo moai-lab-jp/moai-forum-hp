@@ -1358,6 +1358,7 @@ a.member-avatar:hover {
 .archive-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  align-items: start;
   gap: 1.25rem;
   margin: 1.5rem 0 0.5rem;
 }
@@ -1378,8 +1379,9 @@ a.member-avatar:hover {
 }
 
 .archive-photo .archive-img {
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .archive-photo-caption {
